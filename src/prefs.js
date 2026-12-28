@@ -75,7 +75,7 @@ class MainPage extends (Adw.PreferencesPage) {
         this.preferences = preferences;
 
         // Panel corners
-        this.preferences.settings.bind('panel-corners', this._panel_corners, 'state', Gio.SettingsBindFlags.DEFAULT);
+        this.preferences.settings.bind('panel-corners', this._panel_corners, 'active', Gio.SettingsBindFlags.DEFAULT);
         this.preferences.settings.bind('panel-corner-radius', this._panel_radius_adjustment, 'value', Gio.SettingsBindFlags.DEFAULT);
         this.preferences.settings.bind(
             'panel-corner-opacity',
@@ -107,7 +107,7 @@ class MainPage extends (Adw.PreferencesPage) {
         sync_position_row();
 
         // Screen corners
-        this.preferences.settings.bind('screen-corners', this._screen_corners, 'state', Gio.SettingsBindFlags.DEFAULT);
+        this.preferences.settings.bind('screen-corners', this._screen_corners, 'active', Gio.SettingsBindFlags.DEFAULT);
         this.preferences.settings.bind('screen-corner-radius', this._screen_radius_adjustment, 'value', Gio.SettingsBindFlags.DEFAULT);
         this.preferences.settings.bind('screen-corner-opacity', this._screen_opacity_adjustment, 'value', Gio.SettingsBindFlags.DEFAULT);
         this.preferences.SCREEN_CORNER_BACKGROUND_COLOR.changed(_ => {
@@ -120,8 +120,8 @@ class MainPage extends (Adw.PreferencesPage) {
         parse_color_from_setting(this.preferences.SCREEN_CORNER_BACKGROUND_COLOR, this._screen_corner_color);
 
         // Advanced
-        this.preferences.settings.bind('force-extension-values', this._force_extension_values, 'state', Gio.SettingsBindFlags.DEFAULT);
-        this.preferences.settings.bind('debug', this._debug, 'state', Gio.SettingsBindFlags.DEFAULT);
+        this.preferences.settings.bind('force-extension-values', this._force_extension_values, 'active', Gio.SettingsBindFlags.DEFAULT);
+        this.preferences.settings.bind('debug', this._debug, 'active', Gio.SettingsBindFlags.DEFAULT);
     }
 }
 
