@@ -142,8 +142,6 @@ export class PanelCorner extends St.DrawingArea {
 
         this.#side = side;
         this.#settings = settings;
-
-        this.#update_allocation();
     }
 
     remove_connections() {
