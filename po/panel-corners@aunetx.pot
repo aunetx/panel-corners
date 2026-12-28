@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: panel-corners@aunetx\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-10 23:28+0100\n"
+"POT-Creation-Date: 2026-11-03 12:51+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25,53 +25,75 @@ msgstr ""
 msgid "Panel corners"
 msgstr ""
 
-#: resources/ui/main_page.ui:18 resources/ui/main_page.ui:81
+#: resources/ui/main_page.ui:18 resources/ui/main_page.ui:98
 msgid "Radius"
 msgstr ""
 
-#: resources/ui/main_page.ui:19 resources/ui/main_page.ui:82
+#: resources/ui/main_page.ui:19 resources/ui/main_page.ui:99
 msgid "Recommended size is 12 px, to integrate with applications."
 msgstr ""
 
-#: resources/ui/main_page.ui:35 resources/ui/main_page.ui:98
+#: resources/ui/main_page.ui:35 resources/ui/main_page.ui:115
 msgid "Color"
 msgstr ""
 
-#: resources/ui/main_page.ui:36 resources/ui/main_page.ui:99
+#: resources/ui/main_page.ui:36 resources/ui/main_page.ui:116
 msgid "Changes the color of corners, black is recommended."
 msgstr ""
 
-#: resources/ui/main_page.ui:52 resources/ui/main_page.ui:115
+#: resources/ui/main_page.ui:52 resources/ui/main_page.ui:132
 msgid "Opacity"
 msgstr ""
 
-#: resources/ui/main_page.ui:53 resources/ui/main_page.ui:116
+#: resources/ui/main_page.ui:53 resources/ui/main_page.ui:133
 msgid "Defines the corner opacity."
 msgstr ""
 
-#: resources/ui/main_page.ui:72
+#: resources/ui/main_page.ui:70
+msgid "Position"
+msgstr ""
+
+#: resources/ui/main_page.ui:71
+msgid ""
+"Edge of the screen the panel is on. Automatic follows the panel, even if "
+"another extension moves it."
+msgstr ""
+
+#: resources/ui/main_page.ui:76
+msgid "Automatic"
+msgstr ""
+
+#: resources/ui/main_page.ui:77
+msgid "Top"
+msgstr ""
+
+#: resources/ui/main_page.ui:78
+msgid "Bottom"
+msgstr ""
+
+#: resources/ui/main_page.ui:89
 msgid "Screen corners"
 msgstr ""
 
-#: resources/ui/main_page.ui:135
+#: resources/ui/main_page.ui:152
 msgid "Advanced"
 msgstr ""
 
-#: resources/ui/main_page.ui:139
+#: resources/ui/main_page.ui:156
 msgid "Force extension values"
 msgstr ""
 
-#: resources/ui/main_page.ui:140
+#: resources/ui/main_page.ui:157
 msgid ""
 "Allows you to override the current theme-defined corner preference, if the "
 "theme sets one."
 msgstr ""
 
-#: resources/ui/main_page.ui:152
+#: resources/ui/main_page.ui:169
 msgid "Debug"
 msgstr ""
 
-#: resources/ui/main_page.ui:153
+#: resources/ui/main_page.ui:170
 msgid ""
 "Makes the extension verbose in logs, activate when you need to report an "
 "issue."
